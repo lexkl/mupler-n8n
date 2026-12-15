@@ -216,6 +216,14 @@
       "image": "billable-hours.png",
       "text": "Did your paralegal spend this morning chasing missing answers on an I-130?\n\nEvery follow-up email is time you cannot bill. Guided web forms validate responses live so clients submit complete data before you draft.\n\nTry the live demo at mupler.com",
       "tweet_id": "2128972526458138943"
+    },
+    {
+      "date": "2026-12-15 11:25 UTC",
+      "topic": "encryption",
+      "format": "advice",
+      "image": "encryption.png",
+      "text": "Check how clients send tax returns for Form I-864 this week. If SSNs arrive as standard email attachments, switch to a secure link using end-to-end encryption on U.S. servers.\n\nTry the live demo at mupler.com",
+      "tweet_id": "2132799125506642245"
     }
   ]
 }
