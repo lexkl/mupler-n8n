@@ -224,6 +224,14 @@
       "image": "encryption.png",
       "text": "Check how clients send tax returns for Form I-864 this week. If SSNs arrive as standard email attachments, switch to a secure link using end-to-end encryption on U.S. servers.\n\nTry the live demo at mupler.com",
       "tweet_id": "2132799125506642245"
+    },
+    {
+      "date": "2026-12-16 22:12 UTC",
+      "topic": "no-login",
+      "format": "contrast",
+      "image": "no-login.png",
+      "text": "Before: You send a portal invite, but the client forgets their password and abandons I-130 intake entirely.\n\nNow: Send a secure link that opens straight in any browser. No login, no abandoned forms.\n\nFree 2-week trial at mupler.com",
+      "tweet_id": "2133324311968575851"
     }
   ]
 }
