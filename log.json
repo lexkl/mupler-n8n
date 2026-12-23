@@ -232,6 +232,14 @@
       "image": "no-login.png",
       "text": "Before: You send a portal invite, but the client forgets their password and abandons I-130 intake entirely.\n\nNow: Send a secure link that opens straight in any browser. No login, no abandoned forms.\n\nFree 2-week trial at mupler.com",
       "tweet_id": "2133324311968575851"
+    },
+    {
+      "date": "2026-12-23 19:57 UTC",
+      "topic": "intake-to-filing",
+      "format": "observation",
+      "image": "intake-to-filing.png",
+      "text": "When a client finishes intake, the work shouldn't double as your team rekeys raw data into USCIS forms. The distance between completed answers and a ready-to-file PDF should be a single click.\n\nTry the live demo at mupler.com",
+      "tweet_id": "2135827203665342745"
     }
   ]
 }
