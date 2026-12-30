@@ -256,6 +256,14 @@
       "image": "no-tech-skills.png",
       "text": "You sign a new client and send an I-130 intake link before leaving your desk. Zero setup, no drag-and-drop form building, and no onboarding calls.\n\nClean client data generates ready-to-file USCIS PDFs automatically.\n\nSee it at mupler.com",
       "tweet_id": "2137697366022996249"
+    },
+    {
+      "date": "2026-12-30 23:33 UTC",
+      "topic": "mobile-intake",
+      "format": "fact",
+      "image": "mobile-intake.png",
+      "text": "Mobile browsers strip active fields from standard USCIS PDFs.\n\nWhen a client completes Form I-130A intake on a phone, you receive a blank file. Guided web forms capture every answer accurately on any device.\n\nFree 2-week trial at mupler.com",
+      "tweet_id": "2138418183451156607"
     }
   ]
 }
