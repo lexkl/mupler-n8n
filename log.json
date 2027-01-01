@@ -264,6 +264,14 @@
       "image": "mobile-intake.png",
       "text": "Mobile browsers strip active fields from standard USCIS PDFs.\n\nWhen a client completes Form I-130A intake on a phone, you receive a blank file. Guided web forms capture every answer accurately on any device.\n\nFree 2-week trial at mupler.com",
       "tweet_id": "2138418183451156607"
+    },
+    {
+      "date": "2027-01-01 21:19 UTC",
+      "topic": "branding",
+      "format": "pain_point",
+      "image": "branding.png",
+      "text": "Clients paying full fees for an I-130 shouldn't receive a raw USCIS PDF. It makes your practice look no different than a low-cost DIY site. Branded web forms give your firm a polished intake process.\n\nTry the live demo at mupler.com",
+      "tweet_id": "2139109280695410833"
     }
   ]
 }
